@@ -24,8 +24,8 @@ export default function CTABanner() {
               Ready For A Fresh Cut?
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-balance text-gray-400">
-              Book online in under a minute or message us directly on WhatsApp — walk-ins are
-              always welcome too.
+              Book online in under a minute or message us directly on WhatsApp.
+              Walk-ins are always welcome too.
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-4">
               <Link to="/booking" className={buttonVariants({ size: 'lg' })}>

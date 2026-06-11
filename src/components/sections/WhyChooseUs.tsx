@@ -20,7 +20,7 @@ const features = [
     icon: Award,
     title: '9 Years Strong',
     description:
-      'Trusted by Midrand locals since 2017 — a reputation built one cut at a time.',
+      'Trusted by Midrand locals since 2017, with a reputation built one cut at a time.',
   },
   {
     icon: Sparkles,
@@ -37,7 +37,7 @@ export default function WhyChooseUs() {
         <SectionHeading
           eyebrow="Why Sharp Cuts"
           title="Built On Craft, Consistency & Care"
-          description="Every visit is about more than a haircut — it's about leaving sharper than you walked in."
+          description="Every visit is about more than a haircut. It's about leaving sharper than you walked in."
         />
         <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {features.map((feature, i) => (

@@ -5,7 +5,7 @@ export const business: BusinessInfo = {
   shortName: 'Sharp Cuts',
   tagline: 'Premium Cuts. Sharp Lines. Real Craft.',
   description:
-    "Sharp Cuts Barber Co. is a premium barbershop in Kyalami, Midrand — bringing precision fades, classic grooming, and modern style to Gauteng's northern suburbs. Walk-ins welcome, appointments preferred.",
+    "Sharp Cuts Barber Co. is a premium barbershop in Kyalami, Midrand, bringing precision fades, classic grooming, and modern style to Gauteng's northern suburbs. Walk-ins welcome, appointments preferred.",
   founded: 2017,
   phone: '+27 82 555 0142',
   phoneClean: '+27825550142',

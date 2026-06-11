@@ -7,7 +7,7 @@ export default function GalleryPage() {
     <>
       <SEO
         title="Gallery"
-        description="Browse the Sharp Cuts Barber Co. gallery — precision fades, classic cuts, beard sculpting, our shop interior, and community events."
+        description="Browse the Sharp Cuts Barber Co. gallery, featuring precision fades, classic cuts, beard sculpting, our shop interior, and community events."
         path="/gallery"
       />
       <PageHeader

@@ -12,7 +12,7 @@ export default function AboutTeam() {
         <SectionHeading
           eyebrow="The Team"
           title="The Hands Behind The Cuts"
-          description="Four barbers, one standard — every one of them sharpened their craft to earn a chair at Sharp Cuts."
+          description="Four barbers, one standard. Every one of them sharpened their craft to earn a chair at Sharp Cuts."
         />
 
         <div className="mt-16 grid gap-8 sm:grid-cols-2">

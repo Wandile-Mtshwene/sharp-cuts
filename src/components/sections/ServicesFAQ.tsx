@@ -7,12 +7,12 @@ const faqItems = [
   {
     question: 'Do I need an appointment, or can I just walk in?',
     answer:
-      'Walk-ins are always welcome, but appointments are preferred — especially on Friday afternoons and Saturdays when we tend to be busiest. Booking online or via WhatsApp guarantees you a chair at your preferred time.',
+      'Walk-ins are always welcome, but appointments are preferred, especially on Friday afternoons and Saturdays when we tend to be busiest. Booking online or via WhatsApp guarantees you a chair at your preferred time.',
   },
   {
     question: 'What payment methods do you accept?',
     answer:
-      'We accept cash, all major debit and credit cards, EFT, and SnapScan. No card machine downtime worries — we keep multiple options on hand at the till.',
+      'We accept cash, all major debit and credit cards, EFT, and SnapScan. No need to worry about card machine downtime: we keep multiple options on hand at the till.',
   },
   {
     question: 'How do I book, cancel, or reschedule an appointment?',
@@ -22,12 +22,12 @@ const faqItems = [
   {
     question: 'What products do you use on hair and beards?',
     answer:
-      'We use premium, barber-grade pomades, clay, oils, and balms suited to a range of hair types — including products formulated specifically for afro and curly textures. Ask your barber for a recommendation to take home.',
+      'We use premium, barber-grade pomades, clay, oils, and balms suited to a range of hair types, including products formulated specifically for afro and curly textures. Ask your barber for a recommendation to take home.',
   },
   {
     question: 'Do you cater for kids and family bookings?',
     answer:
-      'Absolutely — our barbers are patient with younger clients, and we offer a Father & Son Combo if you want to book back-to-back chairs for the whole crew. Kids under 12 get our dedicated Kids Cut pricing.',
+      'Absolutely. Our barbers are patient with younger clients, and we offer a Father & Son Combo if you want to book back-to-back chairs for the whole crew. Kids under 12 get our dedicated Kids Cut pricing.',
   },
   {
     question: "What happens if I'm running late?",

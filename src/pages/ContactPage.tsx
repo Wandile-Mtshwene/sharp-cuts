@@ -10,13 +10,13 @@ export default function ContactPage() {
     <>
       <SEO
         title="Contact Us"
-        description="Get in touch with Sharp Cuts Barber Co. in Kyalami, Midrand. Visit us, call, WhatsApp, or send us a message — we usually reply within the hour."
+        description="Get in touch with Sharp Cuts Barber Co. in Kyalami, Midrand. Visit us, call, WhatsApp, or send us a message, and we'll usually reply within the hour."
         path="/contact"
       />
       <PageHeader
         eyebrow="Get In Touch"
         title="Let's Get You Booked In"
-        description="Have a question, need directions, or want to plan a group visit? Reach out below — we usually reply within the hour."
+        description="Have a question, need directions, or want to plan a group visit? Reach out below. We usually reply within the hour."
       />
       <section className="pb-24">
         <Container>

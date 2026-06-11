@@ -213,7 +213,7 @@ export default function BookingForm() {
                 </option>
                 {services.map((service) => (
                   <option key={service.id} value={service.id}>
-                    {service.name} — R{service.price}
+                    {service.name} (R{service.price})
                   </option>
                 ))}
               </select>
@@ -243,7 +243,7 @@ export default function BookingForm() {
                 <option value="any">Any available barber</option>
                 {team.map((barber) => (
                   <option key={barber.id} value={barber.id}>
-                    {barber.name} — {barber.role}
+                    {barber.name} ({barber.role})
                   </option>
                 ))}
               </select>

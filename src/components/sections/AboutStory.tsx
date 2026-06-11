@@ -51,15 +51,15 @@ export default function AboutStory() {
               <p>
                 Word travelled fast. What began as a one-man operation grew
                 into a tight-knit team of four barbers, each bringing their
-                own specialty — from precision skin fades to classic hot
-                towel shaves — while keeping the same standard Themba set on
-                day one. Regulars became family, the shop became a fixture in
-                the neighbourhood, and the chairs rarely sit empty.
+                own specialty, from precision skin fades to classic hot
+                towel shaves, all while keeping the same standard Themba set
+                on day one. Regulars became family, the shop became a fixture
+                in the neighbourhood, and the chairs rarely sit empty.
               </p>
               <p>
                 Nearly a decade later, Sharp Cuts is still independently run,
                 still hands-on, and still obsessed with the details that
-                separate a good cut from a great one — clean lines, sharp
+                separate a good cut from a great one: clean lines, sharp
                 tools, and a shop that feels like it's yours the moment you
                 sit down.
               </p>
@@ -76,7 +76,7 @@ export default function AboutStory() {
                 "Every client leaves sharper than they walked in."
               </p>
               <p className="mt-2 text-sm uppercase tracking-[0.2em] text-gold-400">
-                — The Sharp Cuts Philosophy
+                The Sharp Cuts Philosophy
               </p>
             </motion.blockquote>
           </motion.div>

@@ -16,7 +16,7 @@ export default function ServicesPage() {
       <PageHeader
         eyebrow="Services & Pricing"
         title="A Full Menu Of Cuts, Combos & Grooming"
-        description="From precision fades to traditional hot towel shaves, every service is priced upfront — no surprises at the till. Browse the full menu below and book the chair that's right for you."
+        description="From precision fades to traditional hot towel shaves, every service is priced upfront, with no surprises at the till. Browse the full menu below and book the chair that's right for you."
         image="https://images.unsplash.com/photo-1559599101-f09722fb4948?q=80&w=2000&auto=format&fit=crop"
       />
       <ServicesPricing />

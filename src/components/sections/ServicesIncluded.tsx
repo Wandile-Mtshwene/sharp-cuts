@@ -32,7 +32,7 @@ const perks = [
   {
     icon: Check,
     title: 'Complimentary Styling',
-    description: 'Walk out looking fresh — final styling is always on the house.',
+    description: 'Walk out looking fresh, with final styling always on the house.',
   },
 ]
 
@@ -43,7 +43,7 @@ export default function ServicesIncluded() {
         <SectionHeading
           eyebrow="Every Visit"
           title="What's Included"
-          description="No hidden extras — every service comes with these touches as standard."
+          description="No hidden extras: every service comes with these touches as standard."
         />
         <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {perks.map((perk, i) => {

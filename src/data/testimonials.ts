@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: 'Mpho Radebe',
     rating: 5,
     service: 'Skin Fade',
-    text: "Best fade I've had in Gauteng, hands down. Themba knows exactly what he's doing — every line is perfect.",
+    text: "Best fade I've had in Gauteng, hands down. Themba knows exactly what he's doing, and every line is perfect.",
     date: '2 weeks ago',
   },
   {
@@ -14,7 +14,7 @@ export const testimonials: Testimonial[] = [
     name: 'Johan Pretorius',
     rating: 5,
     service: 'The Full Service',
-    text: "Walked in stressed, walked out feeling like a new man. The hot towel shave is unreal — worth every rand.",
+    text: "Walked in stressed, walked out feeling like a new man. The hot towel shave is unreal, worth every rand.",
     date: '1 month ago',
   },
   {
@@ -38,7 +38,7 @@ export const testimonials: Testimonial[] = [
     name: 'Tumi Maseko',
     rating: 5,
     service: 'Kids Cut',
-    text: "My son actually looks forward to haircuts now. Patient and friendly with kids — highly recommend.",
+    text: "My son actually looks forward to haircuts now. Patient and friendly with kids, highly recommend.",
     date: '2 months ago',
   },
   {

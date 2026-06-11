@@ -15,13 +15,13 @@ export default function AboutPage() {
     <>
       <SEO
         title="About Us"
-        description="Learn the story behind Sharp Cuts Barber Co. — Kyalami's home for precision fades, classic grooming, and a team that treats every client like family."
+        description="Learn the story behind Sharp Cuts Barber Co., Kyalami's home for precision fades, classic grooming, and a team that treats every client like family."
         path="/about"
       />
       <PageHeader
         eyebrow="Our Story"
         title="Nearly A Decade Of Sharp Lines"
-        description="From a single chair in Kyalami to a team of four — this is the story, the people, and the philosophy behind Sharp Cuts."
+        description="From a single chair in Kyalami to a team of four: this is the story, the people, and the philosophy behind Sharp Cuts."
         image={headerImage}
       />
       <AboutStory />

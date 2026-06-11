@@ -10,7 +10,7 @@ const milestones = [
     year: `${business.founded}`,
     title: 'Doors Open In Kyalami',
     description:
-      'Sharp Cuts Barber Co. opens with a single chair in Kyalami, Midrand — built on precision fades and a personal touch.',
+      'Sharp Cuts Barber Co. opens with a single chair in Kyalami, Midrand, built on precision fades and a personal touch.',
   },
   {
     year: `${business.founded + 2}`,
@@ -28,7 +28,7 @@ const milestones = [
     year: `${business.founded + 6}`,
     title: 'A Premium Renovation',
     description:
-      'The interior gets a full refresh — new chairs, finishes, and an atmosphere designed for the ultimate grooming experience.',
+      'The interior gets a full refresh: new chairs, new finishes, and an atmosphere built for a proper grooming experience.',
   },
   {
     year: `${currentYear}`,
@@ -44,7 +44,7 @@ export default function AboutTimeline() {
     <section className="bg-charcoal-900 py-24">
       <Container>
         <SectionHeading
-          eyebrow="Our Journey"
+          eyebrow="Our History"
           title="Milestones Along The Way"
           description="From a single chair to a shop the neighbourhood is proud to call its own."
         />

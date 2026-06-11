@@ -16,7 +16,7 @@ export default function BookingPage() {
       <PageHeader
         eyebrow="Book Your Appointment"
         title="Reserve Your Chair"
-        description="Premium fades, sharp lines, and classic grooming — booked in under a minute. Pick your service, your barber, and a time that works for you."
+        description="Premium fades, sharp lines, and classic grooming, booked in under a minute. Pick your service, your barber, and a time that works for you."
       />
 
       <section className="pb-16 sm:pb-20">
